@@ -1,0 +1,84 @@
+{
+  "name": "cypress-humanless",
+  "version": "0.1.0",
+  "description": "Cypress commands for Humanless: disposable email inboxes that return the parsed OTP code or magic link, plus TOTP codes, deleted after each spec. cy.humanlessInbox(), cy.humanlessCode(inbox), cy.humanlessLink(inbox), cy.humanlessTotp(inbox). For your own apps, or apps you have permission to test.",
+  "keywords": [
+    "cypress",
+    "cypress-plugin",
+    "e2e",
+    "otp",
+    "2fa",
+    "totp",
+    "magic-link",
+    "email-testing",
+    "verification",
+    "qa",
+    "humanless"
+  ],
+  "homepage": "https://usehumanless.com/docs/cypress",
+  "bugs": {
+    "url": "https://github.com/usehumanless/cypress-humanless/issues",
+    "email": "hello@usehumanless.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usehumanless/cypress-humanless.git"
+  },
+  "license": "MIT",
+  "author": "Ninety Nine Oranges (https://usehumanless.com)",
+  "type": "module",
+  "sideEffects": [
+    "./dist/support.js",
+    "./dist/support.cjs"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./plugin": {
+      "import": { "types": "./dist/plugin.d.ts", "default": "./dist/plugin.js" },
+      "require": { "types": "./dist/plugin.d.cts", "default": "./dist/plugin.cjs" }
+    },
+    "./support": {
+      "import": { "types": "./dist/support.d.ts", "default": "./dist/support.js" },
+      "require": { "types": "./dist/support.d.cts", "default": "./dist/support.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cy:live": "cypress run --spec cypress/e2e/acme.cy.ts",
+    "check": "npm run build && npm run typecheck && npm test && npm pack --dry-run",
+    "prepublishOnly": "npm run check"
+  },
+  "dependencies": {
+    "humanless": "^0.2.0"
+  },
+  "peerDependencies": {
+    "cypress": ">=12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "cypress": "^16.5.0",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

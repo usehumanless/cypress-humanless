@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tgz
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+.env
+cypress.env.json
