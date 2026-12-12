@@ -15,7 +15,7 @@
     "qa",
     "humanless"
   ],
-  "homepage": "https://usehumanless.com/docs/cypress",
+  "homepage": "https://usehumanless.com/docs/cypress?utm_source=gh-cypress-humanless&utm_medium=package",
   "bugs": {
     "url": "https://github.com/usehumanless/cypress-humanless/issues",
     "email": "hello@usehumanless.com"

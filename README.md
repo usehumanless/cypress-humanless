@@ -1,6 +1,6 @@
 # cypress-humanless
 
-**Cypress commands for [Humanless](https://usehumanless.com): a disposable email inbox per test that returns the parsed OTP code or magic link, plus TOTP codes for authenticator 2FA. Every inbox is deleted after the spec.**
+**Cypress commands for [Humanless](https://usehumanless.com/?utm_source=gh-cypress-humanless&utm_medium=readme): a disposable email inbox per test that returns the parsed OTP code or magic link, plus TOTP codes for authenticator 2FA. Every inbox is deleted after the spec.**
 
 ```js
 cy.humanlessInbox().then((inbox) => {
@@ -113,4 +113,4 @@ With the [`usehumanless/setup-humanless`](https://github.com/usehumanless/setup-
 
 Email and TOTP work today; SMS is not available yet.
 
-Docs: https://usehumanless.com/docs · Playwright: [`@usehumanless/playwright`](https://www.npmjs.com/package/@usehumanless/playwright) · License: MIT
+Docs: https://usehumanless.com/docs?utm_source=gh-cypress-humanless&utm_medium=readme · Playwright: [`@usehumanless/playwright`](https://www.npmjs.com/package/@usehumanless/playwright) · License: MIT
