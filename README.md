@@ -111,6 +111,14 @@ With the [`usehumanless/setup-humanless`](https://github.com/usehumanless/setup-
 - uses: cypress-io/github-action@v6
 ```
 
-Email and TOTP work today; SMS is not available yet.
+Email and TOTP work directly in `cypress-humanless`; dedicated US SMS numbers ($5/number/30 days + $0.10/SMS PAYG, or Builder $49/month) are live via the `humanless` SDK inside `cy.task`.
+
+## How it compares
+
+Humanless focuses on the verification step: parsed OTP codes and magic links from one wait call, TOTP (including importing an existing authenticator), and dedicated US SMS numbers. It's free for 25 email/TOTP identities a month.
+
+- Need sending, email previews or deliverability? MailSlurp or Mailosaur fit better. See [Humanless vs MailSlurp](https://usehumanless.com/compare/mailslurp-alternative?utm_source=gh-cypress-humanless&utm_medium=readme) and [Humanless vs Mailosaur](https://usehumanless.com/compare/mailosaur-alternative?utm_source=gh-cypress-humanless&utm_medium=readme).
+- Only capturing your own app's mail locally? Mailpit is free.
+- All tools side by side: https://usehumanless.com/compare/email-testing-tools?utm_source=gh-cypress-humanless&utm_medium=readme
 
 Docs: https://usehumanless.com/docs?utm_source=gh-cypress-humanless&utm_medium=readme · Playwright: [`@usehumanless/playwright`](https://www.npmjs.com/package/@usehumanless/playwright) · License: MIT
